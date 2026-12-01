@@ -62,3 +62,73 @@
   title: PÄÄTTÖPÄIVÄ klo 8.15-12
   grammar: kuuntelu 2, ohjattu kirjoitelma, kielioppikoe
   other: MUKAAN KONE, KIRJOITUSVÄLINEET JA TUKIMATERIAALI
+  - date: to 3.12.
+  title: Tema - skola
+  grammar: lukusanat
+  other: puhtaaksikirjoitus heti kun saat kirjoitelman
+- date: ma 7.12.
+  title: Tema skola - Text 3
+  grammar: lukusanat
+- date: ti 8.12.
+  title: Tema - skola
+  grammar: lukusanat
+- date: to 10.12.
+  title: Temaord - skola
+  grammar: adjektiivit
+- date: ma 14.12.
+  title: Temaord - familj och släkt
+  grammar: adjektiivit
+  other: Sanakoe skola
+- date: ti 15.12.
+  title: Temaord - familj och släkt
+  grammar: adjektiivit
+- date: to 17.12.
+  title: Temaord - familj och släkt
+  grammar: sivulause
+  other: Kuuntelukoe 1
+- date: ma 21.12.
+  title: SUULLINEN TEHTÄVÄ
+  grammar: sivulause
+  other: palautus Teamsiin
+- date: ti 22.12.
+  title: JULGRÖT OCH JULKYRKA
+  other: ingen lektion
+- date: 23.12.-6.1.
+  title: JULLOV
+  other: Ät pepparkakor och sov mycket!
+- date: to 7.1.
+  title: Tema - utseende
+  grammar: sivulause
+- date: ma 11.1.
+  title: Tema - utseende
+  grammar: substantiivin taivutus
+- date: ti 12.1.
+  title: Tema - utseende och kläder
+  grammar: käskymuoto
+- date: to 14.1.
+  title: Tema - kläder
+  grammar: käskymuoto
+- date: ma 18.1.
+  title: Tema - kläder
+  grammar: substantiivin taivutus
+- date: ti 19.1.
+  title: OHJATTU KIRJOITUSHARJOITUS
+- date: to 21.1.
+  title: Tema hälsa - Text 5
+  grammar: substantiivin taivutus
+- date: ma 25.1.
+  title: Temaord - Välbefinnande och hälsa
+  grammar: substantiivin taivutus
+- date: ti 26.1.
+  title: Temaord - Välbefinnande och hälsa
+  grammar: substantiivin käyttö
+  other: Kuuntelukoe 2
+- date: to 28.1.
+  title: Temaord - Välbefinnande och hälsa
+  grammar: substantiivin käyttö
+  other: Sanakoe Välbefinnande och hälsa
+- date: pe 29.1.
+  title: PÄÄTTÖPÄIVÄ klo 8.15-12.00
+  grammar: suullinen koe, luettu, kielioppi, käännös
+  digi: Testitehtävät löydät opintokortilta, ne ovat vapaaehtoisia plussatehtäviä, palautus päättöpäivään mennessä.
+  other: KONE MUKAAN
