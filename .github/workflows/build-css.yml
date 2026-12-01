@@ -1,0 +1,63 @@
+# GitHub Pages doesn't build CSS, so dist/css/ is committed. This rebuilds it
+# from styles/ after each push and commits the result if it changed, for
+# Less edits made without the local build (e.g. in the GitHub web editor).
+name: Build CSS
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "styles/**"
+      - package.json
+      - package-lock.json
+      - .github/workflows/build-css.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-css
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .tool-versions
+          cache: npm
+
+      - name: Build CSS
+        run: |
+          npm ci
+          npm run build:css
+
+      - name: Commit and push
+        run: |
+          if git diff --quiet -- dist/css; then
+            echo "dist/css is up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/css
+          git commit -m "Build CSS"
+          # A CMS save can land between the pull and the push; if so, pull
+          # again and retry. A failed rebase is a real conflict, so stop.
+          for attempt in 1 2 3 4 5; do
+            if ! git pull --rebase origin master; then
+              git rebase --abort || true
+              echo "::error::Rebasing onto master failed"
+              exit 1
+            fi
+            if git push origin HEAD:master; then
+              exit 0
+            fi
+            echo "Push rejected (attempt $attempt of 5), retrying"
+            sleep $((attempt * 5))
+          done
+          exit 1

@@ -1,6 +1,6 @@
 # Keeps the actions used in .github/workflows up to date. Only GitHub
-# Actions: GitHub Pages pins the Ruby gems, and npm is only used locally
-# for the Less build.
+# Actions: GitHub Pages pins the Ruby gems, and the npm packages only
+# compile the Less (locally and in build-css.yml).
 version: 2
 updates:
   - package-ecosystem: github-actions

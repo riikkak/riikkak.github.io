@@ -1,0 +1,32 @@
+# Checks the YAML data files after each push. A syntax error there fails the
+# GitHub Pages build with a long log; this run fails too, but points at the
+# file and line in an annotation and in the failure email to the pusher.
+# It doesn't stop the Pages build, which runs on its own.
+name: Check YAML
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "_data/**"
+      - _config.yml
+      - .pages.yml
+      - .github/scripts/check-yaml.rb
+      - .github/workflows/check-yaml.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+
+      - name: Parse YAML files
+        run: ruby .github/scripts/check-yaml.rb

@@ -43,6 +43,9 @@ The owner edits content at app.pagescms.org, configured by `.pages.yml`. Each CM
 GitHub Actions push bot commits to `master`:
 - `pages-cms-courses.yml` reruns the course script when `_config.yml`, `_data/asetukset.yml` or `_data/*/courses.yml` change.
 - `normalize-line-endings.yml` re-commits files as LF when CRLF gets in, because the web editors ignore `.gitattributes`.
+- `build-css.yml` reruns `npm run build:css` when `styles/` or the npm files change, and commits `dist/css/` if it differs. It catches Less edits made without the local hook; commit the compiled CSS yourself as before.
+
+`check-yaml.yml` doesn't commit. It parses `_data/`, `_config.yml` and `.pages.yml` with `.github/scripts/check-yaml.rb` and fails with a file-and-line annotation on a syntax error, which would also fail the Pages build. libyaml reports the line where the broken entry starts, so the mistake is often a few lines below it. Run the script locally after hand-editing YAML.
 
 After pushing, pull before further work because a bot commit may have landed. Files must use LF line endings.
 
