@@ -15,14 +15,14 @@
   title: Kuuntelu
   grammar: kuuntelun tekniikkaa
 - date: ke 16.12.
-  title: Puhe P
+  title: Puhe, esittely, raportti P
   grammar: kirjallinen tuottaminen
 - date: pe 18.12.
-  title: Puhe P
+  title:  Puhe, esittely, raportti P
   grammar: kirjallinen tuottaminen
   other: itsenäisten kuunteluiden näyttö
 - date: ma 21.12.
-  title: Puhe P
+  title:  Puhe, esittely, raportti P
 - date: 23.12.-6.1.
   title: JOULULOMA
 - date: pe 8.1.
@@ -41,14 +41,14 @@
   title: Mielipide - pitkä P
   grammar: kirjallinen tuottaminen
 - date: ke 20.1.
-  title: Kertomus
+  title: Kertomus, uutinen
   grammar: kirjallinen tuottaminen
 - date: pe 22.1.
-  title: Kertomus
+  title: Kertomus, uutinen
   grammar: kirjallinen tuottaminen
   other: Päättöpäivän korvaavat digitehtävät valmiina
 - date: ma 25.1.
-  title: Kuuntelu
+  title: Kuuntelu / Extrakirjoitelma
 - date: ke 27.1.
   title: Kuuntelu / Extrakirjoitelma
 - date: ke 3.2.
