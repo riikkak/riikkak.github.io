@@ -11,7 +11,7 @@ published: true
 
 Molempien kielioppiasioiden diat löydät Teamsista.
 
-HUOM! Verbikoe oli merkitty keskiviikolle, mutta johtuen avoimista ovista, pidämme sen torstaina.
+HUOM! Verbikoe oli merkitty keskiviikolle, mutta johtuen avoimista ovista, pidämme sen torstaina. Löydät verbiklistauksen plussamonisteen lisäksi digikirjasta: päävalikko - dor the studert - start - irregular verbs.
 
 **BONUS:**
 
