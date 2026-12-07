@@ -11,9 +11,12 @@ published: true
 
 Molempien kielioppiasioiden diat löydät Teamsista.
 
+HUOM! Verbikoe oli merkitty keskiviikolle, mutta johtuen avoimista ovista, pidämme sen torstaina.
+
 **BONUS:**
 
-Tee halutessasi s. 3 ja s. 6 Extra challenge tehtävät.
+1. Hae halutessasi opelta ti tai ke (luokan edestä) moniste epäsäännöllisten verbien harjoitteluun. Plussamoniste.
+2. Tee halutessasi s. 3 ja s. 6 Extra challenge tehtävät.
 
 **IF YOU WERE ABSENT:**
 
