@@ -9,53 +9,54 @@
   other: Vahvat verbit A-K
 - date: to 10.12.
   title: Text 2 continues
-  grammar: yleisimperfekti
+  grammar: preesens
 - date: ma 14.12.
   title: Text 3 I became a meme!
-  grammar: kestoimperfekti
+  grammar: preesens
   other: Vocabulary test text 2
 - date: ke 16.12.
   title: Text 3 continues
-  grammar: yleisperfekti
+  grammar: imperfekti
   other: Vahvat verbit L-W
 - date: to 17.12.
   title: Text 4 Nobody should have to sit alone
-  grammar: kestoperfekti
+  grammar: imperfekti
 - date: ma 21.12.
   title: Text 4 continues
-  grammar: yleispluskvamperfekti
+  grammar: perfekti
   other: Vocabulary test text 4
 - date: 23.12.-6.1.
   title: CHRISTMAS HOLIDAYS
 - date: to 7.1.
   title: Text 6 Our English
-  grammar: Kestopluskvamperfekti
+  grammar: perfekti
   other: MODULE 2
 - date: ma 11.1.
   title: Text 5 My first apartment
-  grammar: liitekysymykset
+  grammar: pluskvamperfekti
 - date: ke 13.1.
   title: Text 5 continues
-  grammar: futuuri
+  grammar: pluskvamperfekti
 - date: to 14.1.
   title: Text 5 continues
+  grammar: liitekysymykset
 - date: ma 18.1.
   title: Text 7 My pronouns are they/them
-  grammar: futuuri
+  grammar: liitekysymykset
   other: Oral assignment
 - date: ke 20.1.
   title: Text 7 continues
-  grammar: konditionaali
+  grammar: futuuri
 - date: to 21.1.
   title: Text 7 continues
-  grammar: konditionaali
+  grammar: futuuri
 - date: ma 25.1.
   title: Exercises
   grammar: konditionaali
   other: Vocabulary test text 7
 - date: ke 27.1.
   title: Listening comprehension
-  grammar: liitekysymykset
+  grammar: konditionaali
 - date: to 28.1.
   title: Written assignment
   other: arvioitava suoritus, päättöviikon ohjeet
