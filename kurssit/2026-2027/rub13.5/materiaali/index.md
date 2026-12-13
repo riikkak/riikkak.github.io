@@ -22,11 +22,11 @@ published: true
 
 [**Tema Finland harjoitussaniksen tarkistus**](/media/rub3/Finland_harjoitussanis.pdf)
 
-[**Text 2 + medier harjoitussaniksen tarkistus**](/media/rub3/Text 2\_harjoitussanis.pdf)
+[**Text 2 + medier harjoitussaniksen tarkistus**](/media/rub3/Text2_harjoitussanis.pdf)
 
 [**Adjektiivin perustaivutus - tarkistus**](/media/rub3/Adjektiivi_perustaivutus.pdf)
 
-**\[Adjektiivin vertailu - lisäharjoitus\](/media/rub3/Adjektiivin vertailu\_facit.pdf)**
+[**Adjektiivin vertailu - lisäharjoitus**](/media/rub3/Adjektiivinvertailu_facit.pdf)
 
 [**Pronominikertaus - tarkistus**](/media/rub3/Pronomini_facit.pdf)
 
