@@ -22,7 +22,7 @@ published: true
 
 [**Tema Finland harjoitussaniksen tarkistus**](/media/rub3/Finland_harjoitussanis.pdf)
 
-[**Text 2 + medier harjoitussaniksen tarkistus**](/media/rub3/Text2_harjoitussanis.pdf)
+[**Text 2 + medier harjoitussaniksen tarkistus**](/media/rub3/Medier_harjoitussanis.pdf)
 
 [**Adjektiivin perustaivutus - tarkistus**](/media/rub3/Adjektiivi_perustaivutus.pdf)
 
