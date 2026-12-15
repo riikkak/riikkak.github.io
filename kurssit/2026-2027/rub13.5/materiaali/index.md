@@ -26,7 +26,9 @@ published: true
 
 [**Adjektiivin perustaivutus - tarkistus**](/media/rub3/Adjektiivi_perustaivutus.pdf)
 
-[**Adjektiivin vertailu - lisäharjoitus**](/media/rub3/Adjektiivinvertailu_facit.pdf)
+[**Adjektiivin vertailu - lisäharjoitus**](/media/rub3/Adjektiivin vertailu_facit.pdf)
+
+[**Adjektiivin vertailu - plussa**](/media/rub3/Adjektiivivertailu_kaikki.pdf)
 
 [**Pronominikertaus - tarkistus**](/media/rub3/Pronomini_facit.pdf)
 
