@@ -19,27 +19,27 @@
   grammar: imperfekti
   other: Vahvat verbit L-W
 - date: to 17.12.
-  title: Text 4 Nobody should have to sit alone
+  title: Text 5 My first apartment
   grammar: imperfekti
 - date: ma 21.12.
-  title: Text 4 continues
+  title: Text 5 continues
   grammar: perfekti
-  other: Vocabulary test text 4
 - date: 23.12.-6.1.
   title: CHRISTMAS HOLIDAYS
 - date: to 7.1.
-  title: Text 6 Our English
+  title: Text 4 Nobody should have to sit alone
   grammar: perfekti
   other: MODULE 2
 - date: ma 11.1.
-  title: Text 5 My first apartment
+  title: Text 4 continues
   grammar: pluskvamperfekti
 - date: ke 13.1.
-  title: Text 5 continues
+  title: Text 4 continues
   grammar: pluskvamperfekti
 - date: to 14.1.
-  title: Text 5 continues
+  title: Text 6 Our English
   grammar: liitekysymykset
+  other: Vocabulary test text 4
 - date: ma 18.1.
   title: Text 7 My pronouns are they/them
   grammar: liitekysymykset
