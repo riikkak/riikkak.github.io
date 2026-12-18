@@ -19,9 +19,9 @@
 - date: pe 18.12.
   title: Puhe, esittely, raportti P
   grammar: kirjallinen tuottaminen
-  other: itsenäisten kuunteluiden näyttö
 - date: ma 21.12.
   title: Puhe, esittely, raportti P
+  other: Digin tehtäväpaketti tehtynä ja palautettuna
 - date: 23.12.-6.1.
   title: JOULULOMA
 - date: pe 8.1.
@@ -50,6 +50,7 @@
   title: Kuuntelu / Extrakirjoitelma
 - date: ke 27.1.
   title: Kuuntelu / Extrakirjoitelma
+  other: itsenäisten kuunteluiden näyttö
 - date: ke 3.2.
   title: Päättöpäivä
   grammar: EI OHJELMAA
