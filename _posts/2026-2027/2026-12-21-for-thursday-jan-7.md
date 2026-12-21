@@ -7,6 +7,8 @@ published: true
 
 Tee s. 9-10 (Train &amp; Gain). Täytä ensin kaikki mitkä osaat, sitten hyödynnä digikirjan sanakirjaa (kirjan kuva oikealla ylhäällä.
 
+Tammikuussa vaihtuu istumajärjestys. Jos sinulla on jokin painava terveydellinen tai sosiaalinen syy joka tulisi ottaa huomioon paikan tai parin suhteen, laita siitä opelle viestiä 7.1. mennessä.
+
 **IF YOU WERE ABSENT:**
 
 1. Täytä s. 15-17
