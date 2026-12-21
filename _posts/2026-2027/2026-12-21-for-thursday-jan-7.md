@@ -1,0 +1,14 @@
+---
+title: For Thursday Jan 7
+tags: ena01-02.8 läksyt
+published: true
+---
+**MUST DO:**
+
+Tee s. 9-10 (Train &amp; Gain). Täytä ensin kaikki mitkä osaat, sitten hyödynnä digikirjan sanakirjaa (kirjan kuva oikealla ylhäällä.
+
+**IF YOU WERE ABSENT:**
+
+1. Täytä s. 15-17
+2. Pyydä merkinnät s. 14.
+3. Tee tehtäväpaketti text 5 digikirjasta.
